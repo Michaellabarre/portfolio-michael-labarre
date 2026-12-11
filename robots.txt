@@ -1,0 +1,8 @@
+# Portfolio — Michael Heritiana Labarre
+# Site vitrine public : tout est indexable, aucun contenu privé.
+
+User-agent: *
+Allow: /
+
+# Fichiers techniques inutiles pour les moteurs
+Disallow: /404.html
